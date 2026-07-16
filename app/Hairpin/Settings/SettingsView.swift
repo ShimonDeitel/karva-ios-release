@@ -61,10 +61,10 @@ struct SettingsView: View {
                     Link(destination: URL(string: "mailto:s0533495227@gmail.com?subject=Karva%20Support")!) {
                         Text("Contact Support")
                     }
-                    Link(destination: URL(string: "https://hairpindrive.pages.dev/privacy")!) {
+                    Link(destination: URL(string: "https://karva-app.pages.dev/privacy")!) {
                         Text("Privacy Policy")
                     }
-                    Link(destination: URL(string: "https://hairpindrive.pages.dev/terms")!) {
+                    Link(destination: URL(string: "https://karva-app.pages.dev/terms")!) {
                         Text("Terms of Use")
                     }
                 }

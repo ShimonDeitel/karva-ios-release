@@ -6,3 +6,4 @@ DerivedData/
 node_modules/
 backend/.dev.vars
 backend/.wrangler/
+.wrangler/
