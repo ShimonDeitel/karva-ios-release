@@ -1,0 +1,60 @@
+{
+  "identifier" : "8F4C2A10-6E9B-4D2A-9C51-2B7C1A9D0E42",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "",
+    "_developerTeamID" : "W7Q885Q59C",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 0,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21A0B7E4-3C55-4E1D-8F02-9D6A5B3C7F18",
+      "localizations" : [
+
+      ],
+      "name" : "Hairpin Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "2.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "C3D9E1F2-7A48-4B6C-B0D5-1E8F2A3C4B5D",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "All share themes, unlimited albums, GPX export.",
+              "displayName" : "Hairpin Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.deitel.hairpin.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Pro Monthly",
+          "subscriptionGroupID" : "21A0B7E4-3C55-4E1D-8F02-9D6A5B3C7F18",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

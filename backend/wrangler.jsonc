@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "hairpin-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-07-01",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "APPLE_AUDIENCE": "com.deitel.hairpin"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hairpin-db",
+      "database_id": "62bc21da-3d48-4d32-b84d-0492190b491b",
+      "migrations_dir": "./migrations"
+    }
+  ]
+}

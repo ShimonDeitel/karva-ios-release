@@ -1,0 +1,816 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02B8035911B94D3DDF382AC4 /* DriveReelFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FBDC01329E42512CD062F37 /* DriveReelFrame.swift */; };
+		1D09AE1FE9EDFEC31711A2C3 /* AlbumReelTimelineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B365937F8497D270249CE7B6 /* AlbumReelTimelineTests.swift */; };
+		2E55421FAFD4F728AE17A657 /* Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = 954DC8E7DCB4427F837E9712 /* Format.swift */; };
+		30A9A9D069C5F586AD2473B7 /* ProofUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 967BBEF3DA3EBE2C169922A9 /* ProofUITests.swift */; };
+		390FF9257C4A584DD8D1B2D4 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = E46E6EF2617375A6C4C0EB11 /* Haptics.swift */; };
+		3A389CB3A8FCA6592B927AC7 /* ShareStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5946487B61B213EAE8D261A1 /* ShareStudioView.swift */; };
+		4203179266B6939E725F5536 /* KeyboardDismiss.swift in Sources */ = {isa = PBXBuildFile; fileRef = 556BBF254B7B653A89F62F94 /* KeyboardDismiss.swift */; };
+		469FED9073196F0C434380F4 /* ProStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB4979D9ECAC52FFF2E814C6 /* ProStore.swift */; };
+		46D69A96D880D29BE8CA1260 /* ReelStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10C12B53C725B00358830BCB /* ReelStudioView.swift */; };
+		482CFE904D8CEDF2C68F1D4A /* ReelTimelineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72CE854C57ED54A668842C4D /* ReelTimelineTests.swift */; };
+		4A23F519D5BD352CE26026B4 /* HairpinTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0E1366F917137C71D4A9858 /* HairpinTests.swift */; };
+		4E2327A6A5B93D4B537CEBA5 /* DriveDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0EB67C39B506E4CE84A3EA /* DriveDetailView.swift */; };
+		509B6503DE73F43A2E8EF6E5 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF5E514E1E5C991EEE6B5706 /* ProfileView.swift */; };
+		53853AD9AA62CFDCA8D92FE7 /* HairpinAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54585E53E9DC30E0DAA99D9E /* HairpinAPI.swift */; };
+		566F79BC696CF1C7F66626AD /* ReelTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86200F9E1A9A10D67AB7CE30 /* ReelTimeline.swift */; };
+		56A27EFBB887498ED77A55E3 /* AlbumReelStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF94279FD350FD113512F05 /* AlbumReelStudioView.swift */; };
+		56BC5B1FE2DD1F6FD5499FAB /* DriveRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDF2A22005E017F43C7AF64A /* DriveRecorder.swift */; };
+		5C2B42C40103764711E50B2A /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = F640AC8CCCF6A77BE9622EA5 /* Keychain.swift */; };
+		5C80BBCD33EBF3E3F8A6B60B /* AlbumReelTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB833D53D9CB2D3AE48FD9F2 /* AlbumReelTimeline.swift */; };
+		5DE6A00DC38317826BF554AA /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A31F38F120E9FD62B1E7C02 /* PaywallView.swift */; };
+		60F0302EB9E8607B55E61045 /* EditDriveSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1605F48A33597B2363A7B6E /* EditDriveSheet.swift */; };
+		6219B8FE472021FE6D1A76F8 /* Hairpin.storekit in Resources */ = {isa = PBXBuildFile; fileRef = DADC69044728FDE307318446 /* Hairpin.storekit */; };
+		66B7F0C287A6028928B445CD /* FullFeatureUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A61BA56DFA698AD546A27177 /* FullFeatureUITests.swift */; };
+		6F666828B1EF8D2C1A32668E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 69F182E96F0C0BA7FA3C6789 /* Assets.xcassets */; };
+		6FF208C162C0F6576EF433AF /* KeyboardDismissUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA3F12983E6AFC16D340FFB /* KeyboardDismissUITests.swift */; };
+		74F453C6A6ABE60689C0C548 /* LeaderboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42CC47DF6D87B9C2032E4053 /* LeaderboardView.swift */; };
+		862D37134047E76B48E4473B /* RouteShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18417111732A636ED3554CB5 /* RouteShape.swift */; };
+		887C5C91A8070FE7C81DD2FC /* AlbumReelFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C649D5FADD1E563C05BF654 /* AlbumReelFrame.swift */; };
+		91A601D77B98552014299831 /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C478FF4962187B8C2ABF9058 /* AuthManager.swift */; };
+		97F39FECA006F38AEA915148 /* MapThumbnailer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 513CCDA60A914E876176D8E3 /* MapThumbnailer.swift */; };
+		9BE3EC6413320E54B94EB8EC /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D3D99FBA2A7798AD18518BE /* Theme.swift */; };
+		9CC8968F50CA45AD4346E7A1 /* SocialFeatureUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A2CBC0FB4FCFDF3EC9C2F38 /* SocialFeatureUITests.swift */; };
+		9EEA24DA9CD9546AD0E3A425 /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7456BF2DC049E9BA80F9818 /* DemoData.swift */; };
+		A2C1DB283F3E4857981B1D10 /* Geo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0494A2F3EB33EB89F227E1 /* Geo.swift */; };
+		A54B92F70BBAB80DDDBAB9F4 /* Photos.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8F1D15A0B6F687C39FFF4EA /* Photos.swift */; };
+		A82690DBEF0EA5B799BAB3D0 /* FeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AABEF2CB06DD47496131FE2 /* FeedView.swift */; };
+		A943DBD8E2F12AA5C6633CBA /* AlbumReelRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82681C26B27C32BF9B029F39 /* AlbumReelRenderer.swift */; };
+		AD2F8A1C7B5861A26267404A /* AlbumModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 119EC35DB8AA3EA625788843 /* AlbumModelTests.swift */; };
+		BBFFBCE91B0DAFBDC640505A /* ShareCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BCAD0187A42EF3D73D0F81A /* ShareCards.swift */; };
+		C5DB06537FDC7F7DE7D51683 /* InstagramStories.swift in Sources */ = {isa = PBXBuildFile; fileRef = A16C2A43AA66B2FE28BEB253 /* InstagramStories.swift */; };
+		CE064D4D88AEE711DE321CDA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F960848A09F3ADEA44F84E52 /* SettingsView.swift */; };
+		CFD093E083471E034A689CBF /* DriveReelRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 783933AEB3AF03DE3F3A5D76 /* DriveReelRenderer.swift */; };
+		D73C3181F72EE267BC0249F6 /* YouView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EFFA49668F1B0FAF89D11D /* YouView.swift */; };
+		D82366D7BE77942CAA485091 /* HairpinApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA10B7A0457D41DA9FE87750 /* HairpinApp.swift */; };
+		DCA13A9254C91F4EE19E1342 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9724892B9975FF6DB892AA74 /* OnboardingView.swift */; };
+		E080BED34EBB0C5297B8EF41 /* RecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39F68A03626672857BA7585 /* RecordView.swift */; };
+		E3F753F28146296CDB1FC596 /* GPX.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7E44C3ABAC0E47523BD7708 /* GPX.swift */; };
+		F89A23D26F9D2CD7DC062539 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E931814EA36C15F88BE8BCA7 /* Models.swift */; };
+		FB870725BD2DE9B306DA9510 /* AlbumDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BFA78FA99C384713F651AEC /* AlbumDetailView.swift */; };
+		FDAD424A4FB50E1CE394DB91 /* AlbumsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7ADDD0614400F90F6B63297 /* AlbumsView.swift */; };
+		FFF90404BA241138779A8821 /* AlbumReelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C63F38F2C0DFEAD742D937A /* AlbumReelData.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		111DE8EDFF963E977E956A81 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CC8463D1ED50A06D05C9F90F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E061690FBB4DD5106F885C17;
+			remoteInfo = Hairpin;
+		};
+		C3C4CC8853320354ADA184BB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CC8463D1ED50A06D05C9F90F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E061690FBB4DD5106F885C17;
+			remoteInfo = Hairpin;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		10C12B53C725B00358830BCB /* ReelStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReelStudioView.swift; sourceTree = "<group>"; };
+		119EC35DB8AA3EA625788843 /* AlbumModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumModelTests.swift; sourceTree = "<group>"; };
+		157EA9AB2CF2C3408841EB04 /* Hairpin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Hairpin.entitlements; sourceTree = "<group>"; };
+		18417111732A636ED3554CB5 /* RouteShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteShape.swift; sourceTree = "<group>"; };
+		1C63F38F2C0DFEAD742D937A /* AlbumReelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumReelData.swift; sourceTree = "<group>"; };
+		1FF94279FD350FD113512F05 /* AlbumReelStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumReelStudioView.swift; sourceTree = "<group>"; };
+		2AABEF2CB06DD47496131FE2 /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
+		2D3D99FBA2A7798AD18518BE /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		3A31F38F120E9FD62B1E7C02 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		3F0494A2F3EB33EB89F227E1 /* Geo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Geo.swift; sourceTree = "<group>"; };
+		42CC47DF6D87B9C2032E4053 /* LeaderboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardView.swift; sourceTree = "<group>"; };
+		46EFFA49668F1B0FAF89D11D /* YouView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouView.swift; sourceTree = "<group>"; };
+		513CCDA60A914E876176D8E3 /* MapThumbnailer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapThumbnailer.swift; sourceTree = "<group>"; };
+		523AE4CB8516318874E8E0F6 /* HairpinTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HairpinTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		54585E53E9DC30E0DAA99D9E /* HairpinAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HairpinAPI.swift; sourceTree = "<group>"; };
+		556BBF254B7B653A89F62F94 /* KeyboardDismiss.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardDismiss.swift; sourceTree = "<group>"; };
+		5946487B61B213EAE8D261A1 /* ShareStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareStudioView.swift; sourceTree = "<group>"; };
+		5BFA78FA99C384713F651AEC /* AlbumDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumDetailView.swift; sourceTree = "<group>"; };
+		5F0EB67C39B506E4CE84A3EA /* DriveDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveDetailView.swift; sourceTree = "<group>"; };
+		5FBDC01329E42512CD062F37 /* DriveReelFrame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveReelFrame.swift; sourceTree = "<group>"; };
+		69F182E96F0C0BA7FA3C6789 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6A2CBC0FB4FCFDF3EC9C2F38 /* SocialFeatureUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialFeatureUITests.swift; sourceTree = "<group>"; };
+		6C649D5FADD1E563C05BF654 /* AlbumReelFrame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumReelFrame.swift; sourceTree = "<group>"; };
+		72CE854C57ED54A668842C4D /* ReelTimelineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReelTimelineTests.swift; sourceTree = "<group>"; };
+		783933AEB3AF03DE3F3A5D76 /* DriveReelRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveReelRenderer.swift; sourceTree = "<group>"; };
+		7BCAD0187A42EF3D73D0F81A /* ShareCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCards.swift; sourceTree = "<group>"; };
+		82681C26B27C32BF9B029F39 /* AlbumReelRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumReelRenderer.swift; sourceTree = "<group>"; };
+		85D0752DAC099BCEC67A982B /* Hairpin.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Hairpin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		86124EA2128DC8D4D7AB787A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		86200F9E1A9A10D67AB7CE30 /* ReelTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReelTimeline.swift; sourceTree = "<group>"; };
+		864D5EFAF5EB49CA50BE5A22 /* HairpinUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HairpinUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		954DC8E7DCB4427F837E9712 /* Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Format.swift; sourceTree = "<group>"; };
+		967BBEF3DA3EBE2C169922A9 /* ProofUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProofUITests.swift; sourceTree = "<group>"; };
+		9724892B9975FF6DB892AA74 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		A0E1366F917137C71D4A9858 /* HairpinTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HairpinTests.swift; sourceTree = "<group>"; };
+		A1605F48A33597B2363A7B6E /* EditDriveSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditDriveSheet.swift; sourceTree = "<group>"; };
+		A16C2A43AA66B2FE28BEB253 /* InstagramStories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstagramStories.swift; sourceTree = "<group>"; };
+		A61BA56DFA698AD546A27177 /* FullFeatureUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullFeatureUITests.swift; sourceTree = "<group>"; };
+		B365937F8497D270249CE7B6 /* AlbumReelTimelineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumReelTimelineTests.swift; sourceTree = "<group>"; };
+		B7E44C3ABAC0E47523BD7708 /* GPX.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GPX.swift; sourceTree = "<group>"; };
+		BA10B7A0457D41DA9FE87750 /* HairpinApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HairpinApp.swift; sourceTree = "<group>"; };
+		C478FF4962187B8C2ABF9058 /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
+		C7ADDD0614400F90F6B63297 /* AlbumsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumsView.swift; sourceTree = "<group>"; };
+		CB4979D9ECAC52FFF2E814C6 /* ProStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProStore.swift; sourceTree = "<group>"; };
+		CCA3F12983E6AFC16D340FFB /* KeyboardDismissUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardDismissUITests.swift; sourceTree = "<group>"; };
+		D39F68A03626672857BA7585 /* RecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordView.swift; sourceTree = "<group>"; };
+		D7456BF2DC049E9BA80F9818 /* DemoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoData.swift; sourceTree = "<group>"; };
+		DADC69044728FDE307318446 /* Hairpin.storekit */ = {isa = PBXFileReference; path = Hairpin.storekit; sourceTree = "<group>"; };
+		DDF2A22005E017F43C7AF64A /* DriveRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveRecorder.swift; sourceTree = "<group>"; };
+		E46E6EF2617375A6C4C0EB11 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		E931814EA36C15F88BE8BCA7 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		EF5E514E1E5C991EEE6B5706 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		F640AC8CCCF6A77BE9622EA5 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		F8F1D15A0B6F687C39FFF4EA /* Photos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Photos.swift; sourceTree = "<group>"; };
+		F960848A09F3ADEA44F84E52 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FB833D53D9CB2D3AE48FD9F2 /* AlbumReelTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumReelTimeline.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2F435FDD585B40FA3189DD2C /* Feed */ = {
+			isa = PBXGroup;
+			children = (
+				2AABEF2CB06DD47496131FE2 /* FeedView.swift */,
+				513CCDA60A914E876176D8E3 /* MapThumbnailer.swift */,
+			);
+			path = Feed;
+			sourceTree = "<group>";
+		};
+		408CB08539230E740A7FAAD4 /* Reel */ = {
+			isa = PBXGroup;
+			children = (
+				1C63F38F2C0DFEAD742D937A /* AlbumReelData.swift */,
+				6C649D5FADD1E563C05BF654 /* AlbumReelFrame.swift */,
+				82681C26B27C32BF9B029F39 /* AlbumReelRenderer.swift */,
+				1FF94279FD350FD113512F05 /* AlbumReelStudioView.swift */,
+				FB833D53D9CB2D3AE48FD9F2 /* AlbumReelTimeline.swift */,
+				5FBDC01329E42512CD062F37 /* DriveReelFrame.swift */,
+				783933AEB3AF03DE3F3A5D76 /* DriveReelRenderer.swift */,
+				10C12B53C725B00358830BCB /* ReelStudioView.swift */,
+				86200F9E1A9A10D67AB7CE30 /* ReelTimeline.swift */,
+			);
+			path = Reel;
+			sourceTree = "<group>";
+		};
+		4671039C313AF65BD88A3C03 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				F960848A09F3ADEA44F84E52 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		48A06273914035EC7C543881 /* Recording */ = {
+			isa = PBXGroup;
+			children = (
+				DDF2A22005E017F43C7AF64A /* DriveRecorder.swift */,
+				D39F68A03626672857BA7585 /* RecordView.swift */,
+			);
+			path = Recording;
+			sourceTree = "<group>";
+		};
+		4E6BE66B8AFD41C7318A7252 /* HairpinUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A61BA56DFA698AD546A27177 /* FullFeatureUITests.swift */,
+				CCA3F12983E6AFC16D340FFB /* KeyboardDismissUITests.swift */,
+				967BBEF3DA3EBE2C169922A9 /* ProofUITests.swift */,
+				6A2CBC0FB4FCFDF3EC9C2F38 /* SocialFeatureUITests.swift */,
+			);
+			path = HairpinUITests;
+			sourceTree = "<group>";
+		};
+		6A9AE49DA5C89E71D233C3C4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				85D0752DAC099BCEC67A982B /* Hairpin.app */,
+				523AE4CB8516318874E8E0F6 /* HairpinTests.xctest */,
+				864D5EFAF5EB49CA50BE5A22 /* HairpinUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7D912D628ACBD0A38DA71EC4 /* Leaderboard */ = {
+			isa = PBXGroup;
+			children = (
+				C478FF4962187B8C2ABF9058 /* AuthManager.swift */,
+				42CC47DF6D87B9C2032E4053 /* LeaderboardView.swift */,
+				EF5E514E1E5C991EEE6B5706 /* ProfileView.swift */,
+			);
+			path = Leaderboard;
+			sourceTree = "<group>";
+		};
+		8C9932AC93E9DE29BEF1733D = {
+			isa = PBXGroup;
+			children = (
+				DADC69044728FDE307318446 /* Hairpin.storekit */,
+				A11B5CD21A8AF1CA4E468347 /* Hairpin */,
+				D67F42B57E1F8EC429FFC328 /* HairpinTests */,
+				4E6BE66B8AFD41C7318A7252 /* HairpinUITests */,
+				6A9AE49DA5C89E71D233C3C4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		98D71C2F841AB6EC1ED22367 /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				3A31F38F120E9FD62B1E7C02 /* PaywallView.swift */,
+				CB4979D9ECAC52FFF2E814C6 /* ProStore.swift */,
+			);
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		A11B5CD21A8AF1CA4E468347 /* Hairpin */ = {
+			isa = PBXGroup;
+			children = (
+				69F182E96F0C0BA7FA3C6789 /* Assets.xcassets */,
+				157EA9AB2CF2C3408841EB04 /* Hairpin.entitlements */,
+				BA10B7A0457D41DA9FE87750 /* HairpinApp.swift */,
+				86124EA2128DC8D4D7AB787A /* Info.plist */,
+				E931814EA36C15F88BE8BCA7 /* Models.swift */,
+				2D3D99FBA2A7798AD18518BE /* Theme.swift */,
+				E72F7D8E1607BAED16CBB5E7 /* Albums */,
+				DC6E8C5874A2B3C6EE7DC45D /* Detail */,
+				2F435FDD585B40FA3189DD2C /* Feed */,
+				7D912D628ACBD0A38DA71EC4 /* Leaderboard */,
+				C0FC156906816822C64FD974 /* Onboarding */,
+				98D71C2F841AB6EC1ED22367 /* Paywall */,
+				48A06273914035EC7C543881 /* Recording */,
+				408CB08539230E740A7FAAD4 /* Reel */,
+				4671039C313AF65BD88A3C03 /* Settings */,
+				DC8FEDF0BFB34813C2AE5322 /* Share */,
+				CC1766D199AD456314C34331 /* Support */,
+				A86457622233ECD9C1B32F6F /* You */,
+			);
+			path = Hairpin;
+			sourceTree = "<group>";
+		};
+		A86457622233ECD9C1B32F6F /* You */ = {
+			isa = PBXGroup;
+			children = (
+				46EFFA49668F1B0FAF89D11D /* YouView.swift */,
+			);
+			path = You;
+			sourceTree = "<group>";
+		};
+		C0FC156906816822C64FD974 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				9724892B9975FF6DB892AA74 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		CC1766D199AD456314C34331 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				D7456BF2DC049E9BA80F9818 /* DemoData.swift */,
+				954DC8E7DCB4427F837E9712 /* Format.swift */,
+				3F0494A2F3EB33EB89F227E1 /* Geo.swift */,
+				B7E44C3ABAC0E47523BD7708 /* GPX.swift */,
+				54585E53E9DC30E0DAA99D9E /* HairpinAPI.swift */,
+				E46E6EF2617375A6C4C0EB11 /* Haptics.swift */,
+				A16C2A43AA66B2FE28BEB253 /* InstagramStories.swift */,
+				556BBF254B7B653A89F62F94 /* KeyboardDismiss.swift */,
+				F640AC8CCCF6A77BE9622EA5 /* Keychain.swift */,
+				F8F1D15A0B6F687C39FFF4EA /* Photos.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		D67F42B57E1F8EC429FFC328 /* HairpinTests */ = {
+			isa = PBXGroup;
+			children = (
+				119EC35DB8AA3EA625788843 /* AlbumModelTests.swift */,
+				B365937F8497D270249CE7B6 /* AlbumReelTimelineTests.swift */,
+				A0E1366F917137C71D4A9858 /* HairpinTests.swift */,
+				72CE854C57ED54A668842C4D /* ReelTimelineTests.swift */,
+			);
+			path = HairpinTests;
+			sourceTree = "<group>";
+		};
+		DC6E8C5874A2B3C6EE7DC45D /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				5F0EB67C39B506E4CE84A3EA /* DriveDetailView.swift */,
+				A1605F48A33597B2363A7B6E /* EditDriveSheet.swift */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		DC8FEDF0BFB34813C2AE5322 /* Share */ = {
+			isa = PBXGroup;
+			children = (
+				18417111732A636ED3554CB5 /* RouteShape.swift */,
+				7BCAD0187A42EF3D73D0F81A /* ShareCards.swift */,
+				5946487B61B213EAE8D261A1 /* ShareStudioView.swift */,
+			);
+			path = Share;
+			sourceTree = "<group>";
+		};
+		E72F7D8E1607BAED16CBB5E7 /* Albums */ = {
+			isa = PBXGroup;
+			children = (
+				5BFA78FA99C384713F651AEC /* AlbumDetailView.swift */,
+				C7ADDD0614400F90F6B63297 /* AlbumsView.swift */,
+			);
+			path = Albums;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A7560A67E02D01DD71D6989 /* HairpinUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51F8016BF392C8260DF6AEA9 /* Build configuration list for PBXNativeTarget "HairpinUITests" */;
+			buildPhases = (
+				5F3CC6EA7C695BC6EA3558E8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B6B17913326CE0644FDDDD74 /* PBXTargetDependency */,
+			);
+			name = HairpinUITests;
+			packageProductDependencies = (
+			);
+			productName = HairpinUITests;
+			productReference = 864D5EFAF5EB49CA50BE5A22 /* HairpinUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		89D7E433095271306D212619 /* HairpinTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D7114DA04D5184893175219F /* Build configuration list for PBXNativeTarget "HairpinTests" */;
+			buildPhases = (
+				02C2120CB0CE6FCBB53B1887 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ADA1A535492BD2CFCAE060E1 /* PBXTargetDependency */,
+			);
+			name = HairpinTests;
+			packageProductDependencies = (
+			);
+			productName = HairpinTests;
+			productReference = 523AE4CB8516318874E8E0F6 /* HairpinTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E061690FBB4DD5106F885C17 /* Hairpin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E8F470529E63754AB7490347 /* Build configuration list for PBXNativeTarget "Hairpin" */;
+			buildPhases = (
+				86E2445E3FEED9CD2B76E660 /* Sources */,
+				B54557F55732A2EC3EF01972 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Hairpin;
+			packageProductDependencies = (
+			);
+			productName = Hairpin;
+			productReference = 85D0752DAC099BCEC67A982B /* Hairpin.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CC8463D1ED50A06D05C9F90F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0A7560A67E02D01DD71D6989 = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+						TestTargetID = E061690FBB4DD5106F885C17;
+					};
+					89D7E433095271306D212619 = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+					E061690FBB4DD5106F885C17 = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 8ED82BD1139B218D249AAABC /* Build configuration list for PBXProject "Hairpin" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8C9932AC93E9DE29BEF1733D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6A9AE49DA5C89E71D233C3C4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E061690FBB4DD5106F885C17 /* Hairpin */,
+				89D7E433095271306D212619 /* HairpinTests */,
+				0A7560A67E02D01DD71D6989 /* HairpinUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B54557F55732A2EC3EF01972 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F666828B1EF8D2C1A32668E /* Assets.xcassets in Resources */,
+				6219B8FE472021FE6D1A76F8 /* Hairpin.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		02C2120CB0CE6FCBB53B1887 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD2F8A1C7B5861A26267404A /* AlbumModelTests.swift in Sources */,
+				1D09AE1FE9EDFEC31711A2C3 /* AlbumReelTimelineTests.swift in Sources */,
+				4A23F519D5BD352CE26026B4 /* HairpinTests.swift in Sources */,
+				482CFE904D8CEDF2C68F1D4A /* ReelTimelineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5F3CC6EA7C695BC6EA3558E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66B7F0C287A6028928B445CD /* FullFeatureUITests.swift in Sources */,
+				6FF208C162C0F6576EF433AF /* KeyboardDismissUITests.swift in Sources */,
+				30A9A9D069C5F586AD2473B7 /* ProofUITests.swift in Sources */,
+				9CC8968F50CA45AD4346E7A1 /* SocialFeatureUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		86E2445E3FEED9CD2B76E660 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB870725BD2DE9B306DA9510 /* AlbumDetailView.swift in Sources */,
+				FFF90404BA241138779A8821 /* AlbumReelData.swift in Sources */,
+				887C5C91A8070FE7C81DD2FC /* AlbumReelFrame.swift in Sources */,
+				A943DBD8E2F12AA5C6633CBA /* AlbumReelRenderer.swift in Sources */,
+				56A27EFBB887498ED77A55E3 /* AlbumReelStudioView.swift in Sources */,
+				5C80BBCD33EBF3E3F8A6B60B /* AlbumReelTimeline.swift in Sources */,
+				FDAD424A4FB50E1CE394DB91 /* AlbumsView.swift in Sources */,
+				91A601D77B98552014299831 /* AuthManager.swift in Sources */,
+				9EEA24DA9CD9546AD0E3A425 /* DemoData.swift in Sources */,
+				4E2327A6A5B93D4B537CEBA5 /* DriveDetailView.swift in Sources */,
+				56BC5B1FE2DD1F6FD5499FAB /* DriveRecorder.swift in Sources */,
+				02B8035911B94D3DDF382AC4 /* DriveReelFrame.swift in Sources */,
+				CFD093E083471E034A689CBF /* DriveReelRenderer.swift in Sources */,
+				60F0302EB9E8607B55E61045 /* EditDriveSheet.swift in Sources */,
+				A82690DBEF0EA5B799BAB3D0 /* FeedView.swift in Sources */,
+				2E55421FAFD4F728AE17A657 /* Format.swift in Sources */,
+				E3F753F28146296CDB1FC596 /* GPX.swift in Sources */,
+				A2C1DB283F3E4857981B1D10 /* Geo.swift in Sources */,
+				53853AD9AA62CFDCA8D92FE7 /* HairpinAPI.swift in Sources */,
+				D82366D7BE77942CAA485091 /* HairpinApp.swift in Sources */,
+				390FF9257C4A584DD8D1B2D4 /* Haptics.swift in Sources */,
+				C5DB06537FDC7F7DE7D51683 /* InstagramStories.swift in Sources */,
+				4203179266B6939E725F5536 /* KeyboardDismiss.swift in Sources */,
+				5C2B42C40103764711E50B2A /* Keychain.swift in Sources */,
+				74F453C6A6ABE60689C0C548 /* LeaderboardView.swift in Sources */,
+				97F39FECA006F38AEA915148 /* MapThumbnailer.swift in Sources */,
+				F89A23D26F9D2CD7DC062539 /* Models.swift in Sources */,
+				DCA13A9254C91F4EE19E1342 /* OnboardingView.swift in Sources */,
+				5DE6A00DC38317826BF554AA /* PaywallView.swift in Sources */,
+				A54B92F70BBAB80DDDBAB9F4 /* Photos.swift in Sources */,
+				469FED9073196F0C434380F4 /* ProStore.swift in Sources */,
+				509B6503DE73F43A2E8EF6E5 /* ProfileView.swift in Sources */,
+				E080BED34EBB0C5297B8EF41 /* RecordView.swift in Sources */,
+				46D69A96D880D29BE8CA1260 /* ReelStudioView.swift in Sources */,
+				566F79BC696CF1C7F66626AD /* ReelTimeline.swift in Sources */,
+				862D37134047E76B48E4473B /* RouteShape.swift in Sources */,
+				CE064D4D88AEE711DE321CDA /* SettingsView.swift in Sources */,
+				BBFFBCE91B0DAFBDC640505A /* ShareCards.swift in Sources */,
+				3A389CB3A8FCA6592B927AC7 /* ShareStudioView.swift in Sources */,
+				9BE3EC6413320E54B94EB8EC /* Theme.swift in Sources */,
+				D73C3181F72EE267BC0249F6 /* YouView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ADA1A535492BD2CFCAE060E1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E061690FBB4DD5106F885C17 /* Hairpin */;
+			targetProxy = C3C4CC8853320354ADA184BB /* PBXContainerItemProxy */;
+		};
+		B6B17913326CE0644FDDDD74 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E061690FBB4DD5106F885C17 /* Hairpin */;
+			targetProxy = 111DE8EDFF963E977E956A81 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B16475B7B40C1BF4557F240 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_TREAT_WARNINGS_AS_ERRORS = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1778EB2723C12562C532EC99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Hairpin/Hairpin.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Hairpin/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deitel.hairpin;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		2B30E392B7C1988ABD59E4D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]" = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		9109C447997A377402A97181 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deitel.hairpin.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Hairpin;
+			};
+			name = Debug;
+		};
+		A7E8CB5B6DB2B4A34CFDEFBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deitel.hairpin.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Hairpin;
+			};
+			name = Release;
+		};
+		B17C52C3DC2D0CCD811B576F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Hairpin/Hairpin.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Hairpin/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deitel.hairpin;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E48508864C0F7A121D852F82 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deitel.hairpin.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hairpin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Hairpin";
+			};
+			name = Release;
+		};
+		EE8B13357A60FE607AB4F8A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deitel.hairpin.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hairpin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Hairpin";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		51F8016BF392C8260DF6AEA9 /* Build configuration list for PBXNativeTarget "HairpinUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9109C447997A377402A97181 /* Debug */,
+				A7E8CB5B6DB2B4A34CFDEFBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8ED82BD1139B218D249AAABC /* Build configuration list for PBXProject "Hairpin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B16475B7B40C1BF4557F240 /* Debug */,
+				2B30E392B7C1988ABD59E4D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D7114DA04D5184893175219F /* Build configuration list for PBXNativeTarget "HairpinTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE8B13357A60FE607AB4F8A1 /* Debug */,
+				E48508864C0F7A121D852F82 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E8F470529E63754AB7490347 /* Build configuration list for PBXNativeTarget "Hairpin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B17C52C3DC2D0CCD811B576F /* Debug */,
+				1778EB2723C12562C532EC99 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CC8463D1ED50A06D05C9F90F /* Project object */;
+}
