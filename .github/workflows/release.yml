@@ -69,7 +69,7 @@ jobs:
             -archivePath "$RUNNER_TEMP/Karva.xcarchive" \
             CODE_SIGN_STYLE=Manual \
             DEVELOPMENT_TEAM=W7Q885Q59C \
-            CODE_SIGN_IDENTITY="Apple Distribution" \
+            CODE_SIGN_IDENTITY="86B9082F76AC6C39751162810917D1068463561D" \
             PROVISIONING_PROFILE_SPECIFIER="Karva App Store" \
             archive
 
@@ -83,7 +83,7 @@ jobs:
             <key>method</key><string>app-store-connect</string>
             <key>teamID</key><string>W7Q885Q59C</string>
             <key>signingStyle</key><string>manual</string>
-            <key>signingCertificate</key><string>Apple Distribution</string>
+            <key>signingCertificate</key><string>86B9082F76AC6C39751162810917D1068463561D</string>
             <key>provisioningProfiles</key><dict>
               <key>com.deitel.hairpin</key><string>Karva App Store</string>
             </dict>
